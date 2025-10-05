@@ -1,0 +1,118 @@
+[CAREER]
+AbortedSeasons=0
+TotalLaps=0
+TotalRaces=0
+TotalRacesWithAI=0
+TotalPointsScored=0
+TotalChampionships=0
+TotalWins=0
+TotalPoles=0
+TotalLapRecords=0
+AvgStartPosition=0.000000
+AvgFinishPosition=0.000000
+AvgRaceDistance=0.000000
+AvgOpponentStrength=0.000000
+[TRACKLIST]
+Track=VARA RACEWAY,2007_VARA
+Track=OSCHERSLEBEN B-COURSE 06,2006_OSCHERSLEBEN_2
+Track=CURITIBA OVAL,2007_CURITIBA_OVAL
+Track=PORTO 07,PORTO
+Track=PAU 07,PAU
+
+[WEIGHTPENALTIES]
+Initial=10
+Maximum=60
+FirstPlace=40
+SecondPlace=30
+ThirdPlace=20
+FourthPlace=10
+FifthPlace=0
+SixthPlace=-5
+SeventhPlace=-10
+EightPlace=-15
+Default=-20
+MaxPointPenalty=20
+KgPerPoint=0.50
+
+[SCORINGINFO]
+FirstPlace=10
+SecondPlace=8
+ThirdPlace=6
+FourthPlace=5
+FifthPlace=4
+SixthPlace=3
+SeventhPlace=2
+EightPlace=1
+
+[CAREERSEASON]
+Name="CUSTOM CHAMPIONSHIP"
+SeasonStatus=2
+RaceSession=1
+RaceQuarter=-1082130432
+RaceOver=0
+CurrentRace=0
+LoadState=0
+DifficultyMode=3
+RunPratice1=1
+RunPratice2=0
+RunQualify=0
+RunWarmup=0
+TwoRaceFormat=1
+RaceDistanceType=1
+RaceDistanceValue=5
+NumOpponents=6
+OpponentSkill=90
+StartMode=0
+MechanicalFailure=1
+TireWear=1
+FuelUse=1
+DamageSensitivity=100
+WeightPenalties=1
+AutoGear=0
+AutoClutch=0
+Weather=1
+ABS=0
+TractionControl=0
+StabilityHelp=0
+FlagRules=2
+ForcedPitStop=0
+SuperPole=0
+[PLAYER]
+Name="csarnar"
+VehFile="GAMEDATA\TEAMS\WTCC_2006\PEUGOT 407 TEAMS\PEUGEOT SPORT DENMARK\00046_PEUGEOT_SPORT_DENMARK.CAR"
+RCDFile=""
+ModelDesc="Peugeot 407"
+SeasonPoints=0.000000
+PointsPosition=0
+CategorySeasonPoints=0.000000
+CategoryPointsPosition=0
+PolesTaken=0
+OriginalGridPosition=6
+CurrentGridPosition=6
+TempGridPosition=6
+WeightPenalty=10
+PointsPenalty=0
+LastRaceDQ=0
+LastRaceLapsDown=0
+ControlType=0
+Active=1
+
+[OPPONENT00]
+Name="James Thompson"
+VehFile="GAMEDATA\TEAMS\WTCC_2006\SEAT LEON TEAMS\SEAT SPORT UK\00011_SEAT_SPORT_UK.CAR"
+RCDFile=""
+ModelDesc="SEAT Leon"
+SeasonPoints=0.000000
+PointsPosition=0
+CategorySeasonPoints=0.000000
+CategoryPointsPosition=0
+PolesTaken=0
+OriginalGridPosition=0
+CurrentGridPosition=0
+TempGridPosition=0
+WeightPenalty=10
+PointsPenalty=0
+LastRaceDQ=0
+LastRaceLapsDown=0
+ControlType=1
+Active=1
