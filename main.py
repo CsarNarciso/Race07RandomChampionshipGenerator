@@ -105,3 +105,38 @@ print(f"Random oponents -> {oponents}")
 tracks_number = int(input("Number of tracks: "))
 random_tracks = random.sample(sorted(tracks), tracks_number)
 print(f"Random picked tracks: {random_tracks}")
+
+# Generate file with random data
+
+def update(content):
+    new_lines = []
+    section = None
+    opponent_counter = 0
+    tracks_counter = len(random_tracks)
+
+    for line in content.splitlines():
+
+        # If header
+        if line.startswith("[") and line.endswith("]"):
+            section = line.strip("[]")
+            new_lines.append(line)
+            continue
+
+        if section == "TRACKLIST" and line.startswith("Track="):
+            if "Track=" in line and tracks_counter > 0:
+                tracks_counter-=1
+                new_lines.append(f"Track={random_tracks[tracks_counter]},{random_tracks[tracks_counter]}")
+            continue
+
+        new_lines.append(line)
+
+    return "\n".join(new_lines)
+
+
+with open("CustomChampionshipBaseExample.bch", "r") as f:
+    original_base_file_content = f.read()
+
+new_content = update(original_base_file_content)
+
+with open("NewFile.bch", "w") as f:
+    f.write(new_content)
